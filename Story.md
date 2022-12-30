@@ -4,9 +4,9 @@
 - 짧은 단어나 그림을 짧은시간 보여준 다음, 암기한 내용을 체크하는 것이 핵심 기능
 
 ## 1. 기획
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/12508578/210031841-a7f33be4-e0d3-42c6-ba0c-aa1a76001673.jpeg" width="400px"/>
-  <img src="https://user-images.githubusercontent.com/12508578/210031845-95871699-e5bd-4fff-848c-b4d9a70598d6.jpeg" width="400px"/>
+<div align="center" style="width: 100%;">
+  <img src="https://user-images.githubusercontent.com/12508578/210031841-a7f33be4-e0d3-42c6-ba0c-aa1a76001673.jpeg" width="40%"/>
+  <img src="https://user-images.githubusercontent.com/12508578/210031845-95871699-e5bd-4fff-848c-b4d9a70598d6.jpeg" width="40%"/>
 </div>
 
 
