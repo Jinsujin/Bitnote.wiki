@@ -6,5 +6,3 @@
 - [Convention](https://github.com/Jinsujin/Bitnote/wiki/Convention)
 - [Branch rule](https://github.com/Jinsujin/Bitnote/wiki/Branch-rule)
 - [Folder structure](https://github.com/Jinsujin/Bitnote/wiki/Folder-structure)
-
-### 출시
