@@ -1,4 +1,4 @@
-### 기획부터 개발까지의 이야기
+### 기획부터 출시하기까지의 이야기
 - [Story](https://github.com/Jinsujin/Bitnote/wiki/Story)
 
 ### 개발
